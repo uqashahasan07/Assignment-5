@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fafafa;
+}
+
+
+.container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+
+.left-section {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.image-stack {
+    position: relative;
+}
+
+.stack-img {
+    width: 270px;
+    border-radius: 20px;
+    position: absolute;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.img1 { transform: rotate(-4deg); top: 20px; left: 40px; }
+.img2 { transform: rotate(2deg); top: 60px; left: 0; }
+.img3 { transform: rotate(6deg); top: 100px; left: 60px; }
+
+
+.right-section {
+    width: 40%;
+    text-align: center;
+}
+
+.logo {
+    font-family: "Brush Script MT", cursive;
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.login-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dbdbdb;
+    border-radius: 5px;
+    background: #fafafa;
+}
+
+.login-box button {
+    padding: 12px;
+    background: #b04bff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.or-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px 0;
+    color: #8e8e8e;
+    font-size: 14px;
+}
+
+.line {
+    width: 90px;
+    height: 1px;
+    background: #dbdbdb;
+    margin: 0 10px;
+}
+
+.fb-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.fb-icon {
+    width: 20px;
+    margin-right: 6px;
+}
+
+.fb-login a {
+    color: #385185;
+    font-weight: bold;
+}
+
+.forgot {
+    font-size: 13px;
+    color: #00376b;
+}
+
+.signup {
+    margin-top: 20px;
+}
+
+.signup a {
+    color: #0095f6;
+    font-weight: bold;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #777;
+}
